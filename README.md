@@ -110,7 +110,7 @@ Swagger UI:
 http://localhost:8080/swagger-ui/index.html
 ```
 
-![Swagger UI](docs/Swagger-screenshot.png)
+![Swagger UI](docs/Swagger_screenshot.png)
 
 ---
 
